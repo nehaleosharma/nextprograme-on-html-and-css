@@ -1,0 +1,38 @@
+/* Button Hover */
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: purple;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: transform 0.3s;
+}
+
+.btn:hover {
+    background: darkmagenta;
+    transform: scale(1.1);
+}
+
+/* Animation Box */
+.animate {
+    width: 80px;
+    height: 80px;
+    background: orange;
+    position: relative;
+    animation: move 3s infinite alternate;
+}
+
+@keyframes move {
+    from { transform: translateX(0); }
+    to { transform: translateX(200px); }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .btn {
+        background: teal;
+        display: block;
+        text-align: center;
+    }
+}
